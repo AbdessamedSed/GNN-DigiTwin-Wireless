@@ -204,19 +204,29 @@ Users should consult the relevant repository information before redistributing o
 
 ---
 
+
 ## 13. Authors and Contact
 
-**Contact:** Abdessamed Seddiki
+### Dataset Authors
 
-**Laboratory:** Centre de Recherche en Automatique de Nancy (CRAN, UMR 7039)
+- **Abdessamed Seddiki** — Université de Lorraine, CNRS, CRAN, France
+- **Mohamed Ouaddane** — Université de Lorraine, CNRS, CRAN, France - LITAN, ESTIN, Amizour, Algeria
+- **Lemia Louail** — Université de Lorraine, CNRS, CRAN, France
+- **Moufida Maimour** — Université de Lorraine, CNRS, CRAN, France
+- **Eric Rondeau** — Université de Lorraine, CNRS, CRAN, France
+- **Meroua Daoudi** — LITAN, ESTIN, Amizour, Algeria
 
-**Institution:** Université de Lorraine, CNRS
+### Contact
 
-**Location:** Nancy, France
+**Abdessamed Seddiki**  
+PhD Student  
+Centre de Recherche en Automatique de Nancy (CRAN, UMR 7039)  
+Université de Lorraine, CNRS, France
 
-**Email:** abdessamed.seddiki@univ-lorraine.fr
+Email: abdessamed.seddiki@univ-lorraine.fr , ka_seddiki@esi.dz
 
-The complete list of dataset creators and their affiliations will be provided in the DOREL metadata record.
+GitHub: https://github.com/AbdessamedSed/GNN-DigiTwin-Wireless
+
 
 ---
 
