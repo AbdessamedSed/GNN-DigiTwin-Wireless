@@ -1,8 +1,0 @@
-{
-  "MAE_kbps": 136.842453125,
-  "MAPE_percent": 1919.4578170776367,
-  "Acc20_percent": 4.94723644342284,
-  "R2": -1.5315141177769322,
-  "parameters": 5505,
-  "checkpoint_sha256": "0c4412631c124bf04dec20dbefffc4437ee34a5b6dca2831d2004ee5976d3fa5"
-}
