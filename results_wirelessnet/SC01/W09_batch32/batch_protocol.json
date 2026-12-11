@@ -1,0 +1,12 @@
+{
+  "experiment": "W09",
+  "training_graphs_per_forward": 32,
+  "optimizer_steps_per_batch": 1,
+  "validation_forward_graphs": 1,
+  "loss_weighting": "equal per graph",
+  "hidden_dim": 64,
+  "loss": "mape",
+  "lr": 0.001,
+  "epochs": 120,
+  "patience": 15
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "scenario": "SC01",
+    "model": "AFQL-GNN",
+    "seed": 42,
+    "subsample": 0.2,
+    "n_graphs": 2303,
+    "n_flows": 19231,
+    "MAE_bps": 26169.330078125,
+    "RMSE_bps": 123127.0703125,
+    "MAE_kbps": 26.169330078125,
+    "RMSE_kbps": 123.1270703125,
+    "MAPE_percent": 15.223899483680725,
+    "R2": 0.0021491819866990003,
+    "parameters": 270721
+  },
+  {
+    "scenario": "SC01",
+    "model": "WirelessNet-B1-adapted",
+    "seed": 42,
+    "subsample": 0.2,
+    "n_graphs": 2303,
+    "n_flows": 19231,
+    "MAE_bps": 76208.7890625,
+    "RMSE_bps": 137649.390625,
+    "MAE_kbps": 76.2087890625,
+    "RMSE_kbps": 137.649390625,
+    "MAPE_percent": 1467.529010772705,
+    "R2": -0.24711688166716983,
+    "parameters": 270280
+  }
+]

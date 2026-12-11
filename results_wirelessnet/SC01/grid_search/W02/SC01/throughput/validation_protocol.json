@@ -1,0 +1,12 @@
+{
+  "reference": "checkpoints_journal_afql_v3_seed42/SC01/throughput/split.json",
+  "split_sha256": "44a0f304855c6c0853e20fcefc66e94e4f832f356146f11a0fd77f501c0fb243",
+  "epochs": 120,
+  "loss": "mae",
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "patience": 15,
+  "hidden_dim": 64,
+  "torch": "2.14.0+cu130",
+  "device": "cuda"
+}
