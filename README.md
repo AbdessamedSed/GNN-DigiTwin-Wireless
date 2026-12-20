@@ -188,9 +188,9 @@ The complete bibliographic reference and DOI will be added once the publication 
 
 ## 11. Citation
 
-If you use this dataset in your research, please cite the official DOREL dataset record once it is published.
+If you use this dataset in your research, please cite the official DOREL dataset record.
 
-The citation will include the dataset authors, title, publication year, repository, version, and DOI.
+The citation include the dataset authors, title, publication year, repository, version, and DOI.
 
 When referring to the associated prediction methodology, please also cite the corresponding research article.
 
@@ -209,12 +209,12 @@ Users should consult the relevant repository information before redistributing o
 
 ### Dataset Authors
 
-- **Abdessamed Seddiki** — Université de Lorraine, CNRS, CRAN, France
-- **Mohamed Ouaddane** — Université de Lorraine, CNRS, CRAN, France - LITAN, ESTIN, Amizour, Algeria
-- **Lemia Louail** — Université de Lorraine, CNRS, CRAN, France
-- **Moufida Maimour** — Université de Lorraine, CNRS, CRAN, France
-- **Eric Rondeau** — Université de Lorraine, CNRS, CRAN, France
-- **Meroua Daoudi** — LITAN, ESTIN, Amizour, Algeria
+- **Abdessamed Seddiki** - Université de Lorraine, CNRS, CRAN, France
+- **Mohamed Ouaddane** - Université de Lorraine, CNRS, CRAN, France - LITAN, ESTIN, Amizour, Algeria
+- **Lemia Louail** - Université de Lorraine, CNRS, CRAN, France
+- **Moufida Maimour** - Université de Lorraine, CNRS, CRAN, France
+- **Eric Rondeau** - Université de Lorraine, CNRS, CRAN, France
+- **Meroua Daoudi** - LITAN, ESTIN, Amizour, Algeria
 
 ### Contact
 
@@ -223,7 +223,7 @@ PhD Student
 Centre de Recherche en Automatique de Nancy (CRAN, UMR 7039)  
 Université de Lorraine, CNRS, France
 
-Email: abdessamed.seddiki@univ-lorraine.fr , ka_seddiki@esi.dz
+Email: abdessamed.seddiki@univ-lorraine.fr , ka_seddiki@esi.dz, a.samed.seddiki@gmail.com
 
 GitHub: https://github.com/AbdessamedSed/GNN-DigiTwin-Wireless
 
