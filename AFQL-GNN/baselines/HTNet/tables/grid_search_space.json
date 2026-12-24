@@ -1,0 +1,40 @@
+{
+  "design": "8 predefined configurations; not a full Cartesian product",
+  "space": {
+    "Hidden": [
+      64,
+      128,
+      192,
+      256
+    ],
+    "MP_layers": [
+      2,
+      3
+    ],
+    "Attention_heads": [
+      1,
+      2,
+      4
+    ],
+    "LSTM_layers": [
+      1,
+      2
+    ],
+    "Dropout": [
+      0.0,
+      0.1,
+      0.15,
+      0.2
+    ],
+    "Learning_rate": [
+      0.0005,
+      0.0007,
+      0.001
+    ],
+    "Loss": [
+      "huber",
+      "mae",
+      "rmse"
+    ]
+  }
+}

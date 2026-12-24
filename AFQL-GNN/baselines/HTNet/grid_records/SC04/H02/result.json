@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "scenario": "SC04",
+  "protocol": "snapshot",
+  "seed": 42,
+  "parameters": 237697,
+  "best_epoch": 119,
+  "n_graph_windows": {
+    "train": 46007,
+    "val": 9858,
+    "test": 9860
+  },
+  "validation": {
+    "MAE_kbps": 1.33557182266387,
+    "RMSE_kbps": 2.7548543200413618,
+    "MAPE_percent": 204.83102447648,
+    "R2": 0.9976445799520349,
+    "Acc10_percent": 71.13501258781815,
+    "n_flows": 151825,
+    "n_relative": 151734,
+    "n_zero_or_near_zero": 91,
+    "inference_ms_per_flow": 0.01961009220865618
+  },
+  "test": {
+    "MAE_kbps": 1.318286490611188,
+    "RMSE_kbps": 2.5834631017075447,
+    "MAPE_percent": 198.80691934018293,
+    "R2": 0.99790658867262,
+    "Acc10_percent": 71.60032183180331,
+    "n_flows": 151733,
+    "n_relative": 151632,
+    "n_zero_or_near_zero": 101,
+    "inference_ms_per_flow": 0.0193512169780007
+  },
+  "train_seconds": 3313.190639641951,
+  "gpu_peak_memory_mb": 100.6708984375,
+  "config": {
+    "cache_root": "htnet_cache_official",
+    "scenario": "SC04",
+    "output": "runs_htnet_full/grid_official_120/SC04/H02",
+    "protocol": "snapshot",
+    "split_file": "runs_ablation_k4/afql_lite_K4/SC04/throughput/split.json",
+    "sequence_length": 1,
+    "hidden": 64,
+    "layers": 3,
+    "heads": 2,
+    "lstm_layers": 2,
+    "no_lstm": false,
+    "dropout": 0.1,
+    "lr": 0.0007,
+    "weight_decay": 0.0,
+    "loss": "huber",
+    "epochs": 120,
+    "patience": 15,
+    "batch_size": 32,
+    "num_workers": 4,
+    "seed": 42,
+    "relative_eps_bps": 1.0,
+    "device": "cuda",
+    "resume": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "scenario": "SC06",
+  "model": "WirelessNet-full-geometry-adapted",
+  "seed": 42,
+  "subsample": 1.0,
+  "n_graphs": 11511,
+  "parameters": 38017,
+  "n_flows": 455258,
+  "MAE_kbps": 58.67059728989985,
+  "RMSE_kbps": 106.83490966093443,
+  "MAPE_percent": 81.46462413557637,
+  "R2": -0.4396691992013604,
+  "Acc20_percent": 8.337470181743099,
+  "Acc10_percent": 4.796840472874721
+}

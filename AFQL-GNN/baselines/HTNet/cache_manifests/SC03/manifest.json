@@ -1,0 +1,525 @@
+{
+  "scenario": "SC03",
+  "options": {
+    "min_time": 0.2,
+    "max_time": 120.0,
+    "sample_period": 0.1,
+    "max_valid_sinr": 200.0,
+    "keep_empty_snapshots": true,
+    "without_cell_throughput": false
+  },
+  "simulations": [
+    {
+      "cache": "htnet_cache_official/SC03/sim_000.pt",
+      "simulation_id": "01)SC03-P=0.01W-S=PF-Q=50KiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/01)SC03-P=0.01W-S=PF-Q=50KiB/data.json",
+      "sha256": "377c19798cbe1471e89691380cf4b5a28b67b3b57b16e640cb2e130268a328be",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_001.pt",
+      "simulation_id": "02)SC03-P=0.01W-S=PF-Q=100KiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/02)SC03-P=0.01W-S=PF-Q=100KiB/data.json",
+      "sha256": "904a3d19aef199e5966a539825b16d67b31f9e1fa4098e232fe977b20cb0dc1d",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_002.pt",
+      "simulation_id": "03)SC03-P=0.01W-S=PF-Q=2MiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/03)SC03-P=0.01W-S=PF-Q=2MiB/data.json",
+      "sha256": "2821ab6071eabeeb148e1472a4ecb482c0bae7224f77682960188f7e30b0ac08",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_003.pt",
+      "simulation_id": "04)SC03-P=0.01W-S=PF-Q=10MiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/04)SC03-P=0.01W-S=PF-Q=10MiB/data.json",
+      "sha256": "0f912ea458d709cf13a254c239274c8da91c52b80dbf1e0aaa08b3baf1482f5b",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_004.pt",
+      "simulation_id": "05)SC03-P=0.01W-S=MAXCI-Q=50KiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/05)SC03-P=0.01W-S=MAXCI-Q=50KiB/data.json",
+      "sha256": "a79ec24b77dfd0190ee3f126ac00c393fbc2c6fd05be408cd308c1046e71b119",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_005.pt",
+      "simulation_id": "06)SC03-P=0.01W-S=MAXCI-Q=100KiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/06)SC03-P=0.01W-S=MAXCI-Q=100KiB/data.json",
+      "sha256": "3511d8f445be1606c0252f7c1328d318e6e2e9bb7b7f217da2587e9174a5bd5f",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_006.pt",
+      "simulation_id": "07)SC03-P=0.01W-S=MAXCI-Q=2MiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/07)SC03-P=0.01W-S=MAXCI-Q=2MiB/data.json",
+      "sha256": "6782a435bca5d2dc225e5787dc6997fc9e07b78742a0d148e386b284cc7887b5",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_007.pt",
+      "simulation_id": "08)SC03-P=0.01W-S=MAXCI-Q=10MiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/08)SC03-P=0.01W-S=MAXCI-Q=10MiB/data.json",
+      "sha256": "6f6c11fb08fefbc5635105a5f1a70c88e9b44ede50cd9dcac8974ac91555451d",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_008.pt",
+      "simulation_id": "09)SC03-P=0.01W-S=DRR-Q=50KiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/09)SC03-P=0.01W-S=DRR-Q=50KiB/data.json",
+      "sha256": "016205bb46bc73603e1177f8d340e19008527cf55885d8269d23b55701b29412",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_009.pt",
+      "simulation_id": "10)SC03-P=0.01W-S=DRR-Q=100KiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/10)SC03-P=0.01W-S=DRR-Q=100KiB/data.json",
+      "sha256": "ae5c8b66e2c539d2fa15767481e9d4a853f628d503fe8102daa210bdb5a2a873",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_010.pt",
+      "simulation_id": "11)SC03-P=0.01W-S=DRR-Q=2MiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/11)SC03-P=0.01W-S=DRR-Q=2MiB/data.json",
+      "sha256": "66308937dd378649a742ce4a708b43a0a216a53fe96fbb346f172468b28c3b5b",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_011.pt",
+      "simulation_id": "12)SC03-P=0.01W-S=DRR-Q=10MiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/12)SC03-P=0.01W-S=DRR-Q=10MiB/data.json",
+      "sha256": "d217768d192f838222a53c583945c27b250f0d0372855df3b9d924d69c1b085a",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_012.pt",
+      "simulation_id": "17)SC03-P=0.01W-S=MAXCI_MB-Q=50KiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/17)SC03-P=0.01W-S=MAXCI_MB-Q=50KiB/data.json",
+      "sha256": "2e199b4aae0ac94602974264c02de955cbd8b16fc21b9c3e792a6fc0a8f2a1aa",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_013.pt",
+      "simulation_id": "18)SC03-P=0.01W-S=MAXCI_MB-Q=100KiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/18)SC03-P=0.01W-S=MAXCI_MB-Q=100KiB/data.json",
+      "sha256": "a03cebca509a3f05c348e4324917eaca98393cab0292f4a80d22c761ecd30523",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_014.pt",
+      "simulation_id": "19)SC03-P=0.01W-S=MAXCI_MB-Q=2MiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/19)SC03-P=0.01W-S=MAXCI_MB-Q=2MiB/data.json",
+      "sha256": "95ab07be5089d3f7d739bfaf7aef1eda3b4e660e1d6466b9a6e6a4b720658047",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_015.pt",
+      "simulation_id": "20)SC03-P=0.01W-S=MAXCI_MB-Q=10MiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/20)SC03-P=0.01W-S=MAXCI_MB-Q=10MiB/data.json",
+      "sha256": "0de4ce71ce6f7727cb98389a8840d0e4663d060100c2f624470a56a1dbbe3ca6",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_016.pt",
+      "simulation_id": "25)SC03-P=0.1W-S=PF-Q=50KiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/25)SC03-P=0.1W-S=PF-Q=50KiB/data.json",
+      "sha256": "38e64c5487fd6a81efa80962c806b580a440e27d1fbc83946c6e49846ec399b4",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_017.pt",
+      "simulation_id": "26)SC03-P=0.1W-S=PF-Q=100KiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/26)SC03-P=0.1W-S=PF-Q=100KiB/data.json",
+      "sha256": "7f0ef81bedd2210fbbe2547aa1af8d0074caf34990b84cbbbc539a9d424d9708",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_018.pt",
+      "simulation_id": "27)SC03-P=0.1W-S=PF-Q=2MiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/27)SC03-P=0.1W-S=PF-Q=2MiB/data.json",
+      "sha256": "6fe5953a2f272d21339dc64d7cd998b78b48cc39062716c3031f41c0fcbd3525",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_019.pt",
+      "simulation_id": "28)SC03-P=0.1W-S=PF-Q=10MiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/28)SC03-P=0.1W-S=PF-Q=10MiB/data.json",
+      "sha256": "038caa78e2d7ca80d7931a9d461888d52273dec3168e52a38fda56289af1fe94",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_020.pt",
+      "simulation_id": "29)SC03-P=0.1W-S=MAXCI-Q=50KiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/29)SC03-P=0.1W-S=MAXCI-Q=50KiB/data.json",
+      "sha256": "7489dd1751dd09db8dab256ab463ff2067825d7295172ecc474ccabe36e0794b",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_021.pt",
+      "simulation_id": "30)SC03-P=0.1W-S=MAXCI-Q=100KiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/30)SC03-P=0.1W-S=MAXCI-Q=100KiB/data.json",
+      "sha256": "3927d20bb152973beac8f15791fecb07b3691aa54c5899c3022e52a16463c690",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_022.pt",
+      "simulation_id": "31)SC03-P=0.1W-S=MAXCI-Q=2MiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/31)SC03-P=0.1W-S=MAXCI-Q=2MiB/data.json",
+      "sha256": "3dff1dacfb828bbcea84812ac13acbf236986e83926f5e844d10432370257755",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_023.pt",
+      "simulation_id": "32)SC03-P=0.1W-S=MAXCI-Q=10MiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/32)SC03-P=0.1W-S=MAXCI-Q=10MiB/data.json",
+      "sha256": "f484c4e62a1e7d287a2a588977f21b49a798e337b6e1859dc680f24280b5eb63",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_024.pt",
+      "simulation_id": "33)SC03-P=0.1W-S=DRR-Q=50KiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/33)SC03-P=0.1W-S=DRR-Q=50KiB/data.json",
+      "sha256": "1e82f2af112993e0c9db7bb42b6387992aeeb43157f836276c45b4b82ff4312c",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_025.pt",
+      "simulation_id": "34)SC03-P=0.1W-S=DRR-Q=100KiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/34)SC03-P=0.1W-S=DRR-Q=100KiB/data.json",
+      "sha256": "71366dad60510920044039bdb39678ce0ef9892d1fe2a2ae7cc00a2ce29a8d83",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_026.pt",
+      "simulation_id": "35)SC03-P=0.1W-S=DRR-Q=2MiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/35)SC03-P=0.1W-S=DRR-Q=2MiB/data.json",
+      "sha256": "97487f8dc549a08725ce76e400315447e887c93da395e80f494d619f58545ffb",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_027.pt",
+      "simulation_id": "36)SC03-P=0.1W-S=DRR-Q=10MiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/36)SC03-P=0.1W-S=DRR-Q=10MiB/data.json",
+      "sha256": "838728773aac3779f1abd73ea0940504f0911a514364ef3684edafbfdf6856dd",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_028.pt",
+      "simulation_id": "41)SC03-P=0.1W-S=MAXCI_MB-Q=50KiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/41)SC03-P=0.1W-S=MAXCI_MB-Q=50KiB/data.json",
+      "sha256": "a4b6ecee8e79d0ab8b90ca6bfb9db5ebaa6e8b30a1bff9595981db9e6e428122",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_029.pt",
+      "simulation_id": "42)SC03-P=0.1W-S=MAXCI_MB-Q=100KiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/42)SC03-P=0.1W-S=MAXCI_MB-Q=100KiB/data.json",
+      "sha256": "3a22645da94d6263d63c0f75f115e06d6bb7b6eb0ec2bb52bacf1da01111da70",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_030.pt",
+      "simulation_id": "43)SC03-P=0.1W-S=MAXCI_MB-Q=2MiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/43)SC03-P=0.1W-S=MAXCI_MB-Q=2MiB/data.json",
+      "sha256": "498f048e8b37419759d584d0969259dc4aa56c3e8f833f0fd40b30e7d699e7d0",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_031.pt",
+      "simulation_id": "44)SC03-P=0.1W-S=MAXCI_MB-Q=10MiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/44)SC03-P=0.1W-S=MAXCI_MB-Q=10MiB/data.json",
+      "sha256": "ac7e682e2b72551d205c5c61c95d16303714941854357e3d825cdbea8d75a740",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_032.pt",
+      "simulation_id": "49)SC03-P=0.5W-S=PF-Q=50KiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/49)SC03-P=0.5W-S=PF-Q=50KiB/data.json",
+      "sha256": "eccef4e68a84eba958e377a37672edc100a26b5f433caf4421ff81630e6fe56d",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_033.pt",
+      "simulation_id": "50)SC03-P=0.5W-S=PF-Q=100KiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/50)SC03-P=0.5W-S=PF-Q=100KiB/data.json",
+      "sha256": "ed1b1ba2c32ac8af92a6361dfa93c5392378ebaa664f338ec073617e8ac2f958",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_034.pt",
+      "simulation_id": "51)SC03-P=0.5W-S=PF-Q=2MiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/51)SC03-P=0.5W-S=PF-Q=2MiB/data.json",
+      "sha256": "e63f853384b57e444f77b3d174a81cb6b947a54cb8c553eac04ec392d3117a39",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_035.pt",
+      "simulation_id": "52)SC03-P=0.5W-S=PF-Q=10MiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/52)SC03-P=0.5W-S=PF-Q=10MiB/data.json",
+      "sha256": "6930c43be7780a12053219e23e0f728439d158e80b869231362c546e5e0e2441",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_036.pt",
+      "simulation_id": "53)SC03-P=0.5W-S=MAXCI-Q=50KiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/53)SC03-P=0.5W-S=MAXCI-Q=50KiB/data.json",
+      "sha256": "bf6c1ef59828ed555e5c85c9d50f352aa6c9bce753bd12b5235fe3242319f7db",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_037.pt",
+      "simulation_id": "54)SC03-P=0.5W-S=MAXCI-Q=100KiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/54)SC03-P=0.5W-S=MAXCI-Q=100KiB/data.json",
+      "sha256": "0d31fd02a3dccf27f10b7f08fc27919ebb5bc0a59b63297a1ba26d9b1ee32468",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_038.pt",
+      "simulation_id": "55)SC03-P=0.5W-S=MAXCI-Q=2MiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/55)SC03-P=0.5W-S=MAXCI-Q=2MiB/data.json",
+      "sha256": "338ecc5879ee9b1adb291bd981018ad9a2e5a893c3d8bd14673023900e6d736d",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_039.pt",
+      "simulation_id": "56)SC03-P=0.5W-S=MAXCI-Q=10MiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/56)SC03-P=0.5W-S=MAXCI-Q=10MiB/data.json",
+      "sha256": "092007c1d691186a82fcdaf6f8bad5863066f353f2c6f3919d41a78bf17bf6f4",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_040.pt",
+      "simulation_id": "57)SC03-P=0.5W-S=DRR-Q=50KiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/57)SC03-P=0.5W-S=DRR-Q=50KiB/data.json",
+      "sha256": "1aeab36f85909edee03dd8cc4fdf4ed8f15b419a0b660a3063313a423e154019",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_041.pt",
+      "simulation_id": "58)SC03-P=0.5W-S=DRR-Q=100KiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/58)SC03-P=0.5W-S=DRR-Q=100KiB/data.json",
+      "sha256": "a0c4c8831d7f2c854a709e418fce27c958dafcd0149d2cd691ee4334e3d58b77",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_042.pt",
+      "simulation_id": "59)SC03-P=0.5W-S=DRR-Q=2MiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/59)SC03-P=0.5W-S=DRR-Q=2MiB/data.json",
+      "sha256": "1ffeef785bc4410dabd4ce7f97f0b6174eb00ff885bcaa05bf305fed4ae33194",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_043.pt",
+      "simulation_id": "60)SC03-P=0.5W-S=DRR-Q=10MiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/60)SC03-P=0.5W-S=DRR-Q=10MiB/data.json",
+      "sha256": "ec130dc277e5726686eb4333a17bab7493ab52977afde258d6687e4bcae5c3d5",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_044.pt",
+      "simulation_id": "65)SC03-P=0.5W-S=MAXCI_MB-Q=50KiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/65)SC03-P=0.5W-S=MAXCI_MB-Q=50KiB/data.json",
+      "sha256": "0a8bd794474b9bf60931346f5807fc05ecc422cb73d852ff0dc63501a3bae1f9",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_045.pt",
+      "simulation_id": "66)SC03-P=0.5W-S=MAXCI_MB-Q=100KiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/66)SC03-P=0.5W-S=MAXCI_MB-Q=100KiB/data.json",
+      "sha256": "4fe9fdf8a7531d33d503f66124122aba056530e1bfa0826422884007e2af130f",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_046.pt",
+      "simulation_id": "67)SC03-P=0.5W-S=MAXCI_MB-Q=2MiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/67)SC03-P=0.5W-S=MAXCI_MB-Q=2MiB/data.json",
+      "sha256": "0224fc8f735d149c5dd741c60292f65984e482ddf5fbd530fac847ff38102df6",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_047.pt",
+      "simulation_id": "68)SC03-P=0.5W-S=MAXCI_MB-Q=10MiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/68)SC03-P=0.5W-S=MAXCI_MB-Q=10MiB/data.json",
+      "sha256": "f2eabb907395c2f3e395a1a7013bdd6fbf7d82631fe80e015da139f296f9b192",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_048.pt",
+      "simulation_id": "73)SC03-P=2W-S=PF-Q=50KiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/73)SC03-P=2W-S=PF-Q=50KiB/data.json",
+      "sha256": "ba57be8162805f8aa71c4bc7dc46c16625f1ad576b5773378165b6449f5e2286",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_049.pt",
+      "simulation_id": "74)SC03-P=2W-S=PF-Q=100KiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/74)SC03-P=2W-S=PF-Q=100KiB/data.json",
+      "sha256": "552c771f945e5deba34473488eb6a01efa470b34e316dae12aa1755e990544fd",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_050.pt",
+      "simulation_id": "75)SC03-P=2W-S=PF-Q=2MiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/75)SC03-P=2W-S=PF-Q=2MiB/data.json",
+      "sha256": "508a86f0c1c3bdddce52edd12d5305d6eecf318fe2a084f667ee30988b98b57b",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_051.pt",
+      "simulation_id": "76)SC03-P=2W-S=PF-Q=10MiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/76)SC03-P=2W-S=PF-Q=10MiB/data.json",
+      "sha256": "b45733d3684cb2a3371db49deaa8b0a033a81767e9f428ce22bda23ed45d6e98",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_052.pt",
+      "simulation_id": "77)SC03-P=2W-S=MAXCI-Q=50KiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/77)SC03-P=2W-S=MAXCI-Q=50KiB/data.json",
+      "sha256": "da025523e74f68ba0be1c291d52ad1bce698df2c058abd3786a5f6926024e12d",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_053.pt",
+      "simulation_id": "78)SC03-P=2W-S=MAXCI-Q=100KiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/78)SC03-P=2W-S=MAXCI-Q=100KiB/data.json",
+      "sha256": "0a994ed1f6e04aecc2308ef49089145a9751224ea45b4106b49c4db14bde7f7b",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_054.pt",
+      "simulation_id": "79)SC03-P=2W-S=MAXCI-Q=2MiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/79)SC03-P=2W-S=MAXCI-Q=2MiB/data.json",
+      "sha256": "ddc7707fda66c878a1cf5aadcbde362148ef424cf70b984ba98aeeaf877dddfd",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_055.pt",
+      "simulation_id": "80)SC03-P=2W-S=MAXCI-Q=10MiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/80)SC03-P=2W-S=MAXCI-Q=10MiB/data.json",
+      "sha256": "ae97e79de455845c4753fa4354c857677a250f7aa3fbc73d6c04152974574358",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_056.pt",
+      "simulation_id": "81)SC03-P=2W-S=DRR-Q=50KiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/81)SC03-P=2W-S=DRR-Q=50KiB/data.json",
+      "sha256": "7967c02128ed43a8170957e4a4dcbd26cb0b14ba962f5c8dfbc73bad090d8269",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_057.pt",
+      "simulation_id": "82)SC03-P=2W-S=DRR-Q=100KiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/82)SC03-P=2W-S=DRR-Q=100KiB/data.json",
+      "sha256": "6e45d191557270eb0346104eae2135c4758819bccbc911bc4d9a19c3504d3949",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_058.pt",
+      "simulation_id": "83)SC03-P=2W-S=DRR-Q=2MiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/83)SC03-P=2W-S=DRR-Q=2MiB/data.json",
+      "sha256": "fdc08826c788cb3e4f94b7550bd3f984e8bbf2905582e9047a17b7222722611c",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_059.pt",
+      "simulation_id": "84)SC03-P=2W-S=DRR-Q=10MiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/84)SC03-P=2W-S=DRR-Q=10MiB/data.json",
+      "sha256": "9e6341b5f4fdec7e0102447ce5bdc3a6b637bdc4833c65b4fa0bb056ddf7cdf3",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_060.pt",
+      "simulation_id": "89)SC03-P=2W-S=MAXCI_MB-Q=50KiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/89)SC03-P=2W-S=MAXCI_MB-Q=50KiB/data.json",
+      "sha256": "3f0cf67f619b18566b18ca8f2179610eaf1e65a1d1257a7104edec483f5077ae",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_061.pt",
+      "simulation_id": "90)SC03-P=2W-S=MAXCI_MB-Q=100KiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/90)SC03-P=2W-S=MAXCI_MB-Q=100KiB/data.json",
+      "sha256": "2e3cce9313cd7367c2c13a99fb6e9cc0fb4bc4cf622fd00311745f5a09650b00",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_062.pt",
+      "simulation_id": "91)SC03-P=2W-S=MAXCI_MB-Q=2MiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/91)SC03-P=2W-S=MAXCI_MB-Q=2MiB/data.json",
+      "sha256": "73cc650cd1c3a6599607f15be94757c7897497f311c59190afb8c1e02d182f8c",
+      "snapshots": 1199,
+      "flows": 20
+    },
+    {
+      "cache": "htnet_cache_official/SC03/sim_063.pt",
+      "simulation_id": "92)SC03-P=2W-S=MAXCI_MB-Q=10MiB",
+      "source": "/home/abdessamedseddiki/omnet/GNN-DigiTwin-Wireless-merge/SC03/data/92)SC03-P=2W-S=MAXCI_MB-Q=10MiB/data.json",
+      "sha256": "e8bf38f7959142873bae06d7029f9aea247c3432da065cc389797d18508430ce",
+      "snapshots": 1199,
+      "flows": 20
+    }
+  ]
+}

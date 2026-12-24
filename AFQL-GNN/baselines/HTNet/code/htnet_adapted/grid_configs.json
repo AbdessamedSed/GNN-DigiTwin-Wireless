@@ -1,0 +1,11 @@
+[
+  {"id":"H00_original_anchor","hidden":128,"layers":2,"heads":1,"lstm_layers":2,"dropout":0.0,"lr":0.001,"loss":"rmse"},
+  {"id":"H01","hidden":64,"layers":2,"heads":2,"lstm_layers":1,"dropout":0.10,"lr":0.001,"loss":"mae"},
+  {"id":"H02","hidden":64,"layers":3,"heads":2,"lstm_layers":2,"dropout":0.10,"lr":0.0007,"loss":"huber"},
+  {"id":"H03","hidden":128,"layers":2,"heads":2,"lstm_layers":1,"dropout":0.10,"lr":0.001,"loss":"mae"},
+  {"id":"H04","hidden":128,"layers":2,"heads":4,"lstm_layers":2,"dropout":0.10,"lr":0.0007,"loss":"mae"},
+  {"id":"H05","hidden":128,"layers":3,"heads":4,"lstm_layers":2,"dropout":0.15,"lr":0.0007,"loss":"huber"},
+  {"id":"H06","hidden":192,"layers":2,"heads":4,"lstm_layers":2,"dropout":0.15,"lr":0.0005,"loss":"mae"},
+  {"id":"H07","hidden":256,"layers":2,"heads":4,"lstm_layers":2,"dropout":0.20,"lr":0.0005,"loss":"huber"}
+]
+

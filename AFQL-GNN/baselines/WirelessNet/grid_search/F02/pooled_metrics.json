@@ -1,0 +1,11 @@
+{
+  "model": "WirelessNet-full-geometry-adapted",
+  "n_scenarios": 7,
+  "n_flows": 1698197,
+  "MAE_kbps": 8.424802788200653,
+  "RMSE_kbps": 31.08183539100232,
+  "MAPE_percent": 4286.559863985749,
+  "R2": 0.8649265548524446,
+  "Acc20_percent": 72.10718191116814,
+  "Acc10_percent": 59.119760546037945
+}

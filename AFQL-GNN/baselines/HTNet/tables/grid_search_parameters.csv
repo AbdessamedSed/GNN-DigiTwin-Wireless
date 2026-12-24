@@ -1,0 +1,9 @@
+Config,Hidden,MP_layers,Attention_heads,LSTM_layers,Dropout,Learning_rate,Weight_decay,Loss,Parameters
+H00_original_anchor,128,2,1,2,0.0,0.001,0.0,rmse,728065
+H01,64,2,2,1,0.1,0.001,0.0,mae,150529
+H02,64,3,2,2,0.1,0.0007,0.0,huber,237697
+H03,128,2,2,1,0.1,0.001,0.0,mae,595969
+H04,128,2,4,2,0.1,0.0007,0.0,mae,728065
+H05,128,3,4,2,0.15,0.0007,0.0,huber,942337
+H06,192,2,4,2,0.15,0.0005,0.0,mae,1632769
+H07,256,2,4,2,0.2,0.0005,0.0,huber,2897921

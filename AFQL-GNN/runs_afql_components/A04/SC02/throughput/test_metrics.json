@@ -1,0 +1,15 @@
+{
+  "scenario": "SC02",
+  "model": "AFQL-Lite-no-delay",
+  "seed": 42,
+  "subsample": 1.0,
+  "n_graphs": 23022,
+  "parameters": 13677,
+  "n_flows": 207198,
+  "MAE_kbps": 0.03146192493007354,
+  "RMSE_kbps": 0.07987593696724532,
+  "MAPE_percent": 0.9193298151410675,
+  "R2": 0.9999644829413072,
+  "Acc10_percent": 99.33010936399,
+  "ablation_variant": "A04"
+}

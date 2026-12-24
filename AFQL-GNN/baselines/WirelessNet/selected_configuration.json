@@ -1,0 +1,12 @@
+{
+  "Config": "F07",
+  "hidden_dim": 512,
+  "loss": "mae",
+  "lr": 0.0007,
+  "batch_size": 32,
+  "epochs": 120,
+  "patience": 15,
+  "weight_decay": 0.0001,
+  "seed": 42,
+  "Parameters": 545281
+}

@@ -1,0 +1,15 @@
+{
+  "Config": "L08",
+  "hidden_dim": 52,
+  "iterations": 4,
+  "loss": "mae",
+  "lr": 0.001,
+  "batch_size": 32,
+  "weight_decay": 0.0001,
+  "epochs": 120,
+  "patience": 15,
+  "seed": 42,
+  "Attention_heads": 4,
+  "Dropout": 0.1,
+  "Parameters": 46697
+}
