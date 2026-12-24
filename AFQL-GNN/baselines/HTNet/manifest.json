@@ -1,0 +1,50 @@
+{
+  "created_utc": "2026-12-17T08:39:53.883850+00:00",
+  "grid_root": "runs_htnet_full/grid_official_120",
+  "completed_runs": 56,
+  "selected_configuration": "H06",
+  "selection_rule": "Maximum unweighted mean validation Acc@10 across seven scenarios; validation MAE used as tie-breaker.",
+  "training_protocol": {
+    "epochs_max": 120,
+    "patience": 15,
+    "batch_size": 32,
+    "sequence_length": 1,
+    "seed": 42,
+    "protocol": "snapshot",
+    "split_source": "runs_ablation_k4/afql_lite_K4/{scenario}/throughput/split.json"
+  },
+  "H06": {
+    "hidden": 192,
+    "message_passing_layers": 2,
+    "attention_heads": 4,
+    "lstm_layers": 2,
+    "dropout": 0.15,
+    "learning_rate": 0.0005,
+    "loss": "mae",
+    "parameters": 1632769
+  },
+  "macro_test_metrics": {
+    "MAE_kbps": 2.566230266483403,
+    "RMSE_kbps": 11.271836778278079,
+    "MAPE_percent": 2196.593934611125,
+    "R2": 0.9444269454427983,
+    "Acc10_percent": 91.37820843130885
+  },
+  "source_sha256": {
+    "htnet_adapted/model.py": "014d94931767b7e62164286e4389e3faa73a84599b0746c365ed3388fcfa4768",
+    "htnet_adapted/dataset.py": "3ee93efc2b0047bff3266228988b630a44e2755d24f559a82d32c44f3ea650a6",
+    "htnet_adapted/preprocessing.py": "378c6de14e220bbea5a64e0d386ea77d705d65503150770520e8ab748bb42ea0",
+    "htnet_adapted/run.py": "cc56b81ed376632aa201aab1e7f25ff5ac069154a09c6c4ade862525ecf412ab",
+    "htnet_adapted/grid.py": "831d59672b344238c193e83479c017feacf9e84dcd5b1b277a548447d5fa3f11",
+    "htnet_adapted/grid_configs.json": "6a91a5c210b97882243d99d8f1a741b8da5a8cde0027b438c84be7c4cf625acb"
+  },
+  "split_sha256": {
+    "SC01": "bd9bea3f7315a3f8fd55005c2616b4abe44c7f7a9982cf1622e5ad5906bba29b",
+    "SC02": "a5714fa9c7379c4dbea9ad426ec9fbec8e31dc1dae044e794966dc1e8a4ee690",
+    "SC03": "836d2f83c40a155402cc6a2db4ff2ac2ad5d64587a4e1377594026196f9be420",
+    "SC04": "0f5958be77f098e3a378156180bb72a7b3773009a27d0e3aeb3cd248009f3ab4",
+    "SC05": "12bd9d7c2396c89f47ff6d76d15e1733c95e929c007ccbefb7c91c587268c4ee",
+    "SC06": "bf5622669ea05a92f953396efb7f50a30f0b86ca1d304f34801a8c116dbd3201",
+    "SC07": "6d957e87e696d983fca8234ab315a0728c1ff12eb15336a26fd39e5a4f11096b"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "Config": "F07",
+  "Hidden_dim": 512,
+  "Loss": "MAE",
+  "LR": 0.0007,
+  "Batch_size": 32,
+  "Parameters": 545281,
+  "Val_MAE_kbps": 4.47152797688923,
+  "Val_RMSE_kbps": 12.217430769971774,
+  "Val_MAPE_percent": 1400.8589001330895,
+  "Val_R2": 0.92527950956473,
+  "Val_Acc10_percent": 69.86614253498365
+}
